@@ -1,0 +1,5 @@
+@online{sw-stats,
+	author = {{SonicWall}},
+	title = {SonicWall Threat Report 2022},
+	url = {https://www.sonicwall.com/medialibrary/de/white-paper/executive-summary-2022-sonicwall-cyber-threat-report.pdf},
+}

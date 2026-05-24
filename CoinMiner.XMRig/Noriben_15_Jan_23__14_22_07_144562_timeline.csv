@@ -1,0 +1,537 @@
+14:22:08,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:08,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:08,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:08,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:09,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:09,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:09,Registry,RegSetValue,svchost.exe,744,HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1000\\Device\HarddiskVolume1\Windows\System32\dllhost.exe,  =  B0 C3 15 5F E4 28 D9 01 00 00 00 00 00 00 00 00
+14:22:09,Process,CreateProcess,svchost.exe,744,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},1564
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop\tools
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop\tools
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:10,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop\tools
+14:22:10,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop\tools
+14:22:12,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:12,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:12,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:12,File,CreateFile,svchost.exe,1504,C:\Windows\Fonts\segoeui.ttf,2d463c1eca8e14f2d9aaa1d750310539,,
+14:22:12,File,CreateFile,svchost.exe,1504,C:\Windows\Fonts\segoeui.ttf,2d463c1eca8e14f2d9aaa1d750310539,,
+14:22:13,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:13,File,CreateFile,ProcessHacker.exe,6620,C:\Windows\System32\ntmarta.dll,d9ec03945ef428e6eeb040f9024a6ec6,,
+14:22:13,File,CreateFile,ProcessHacker.exe,6620,C:\Windows\System32\CoreMessaging.dll,2ae691e3e25ca8e5b6d0d89dd4f5c4e1,,
+14:22:13,File,CreateFile,ProcessHacker.exe,6620,C:\Windows\System32\WinTypes.dll,22d054056dba9db0752409a7fd5a8929,,
+14:22:13,File,CreateFile,ProcessHacker.exe,6620,C:\Windows\System32\CoreUIComponents.dll,c7664dcf42c8a07ad3c99dc7868ecf13,,
+14:22:13,File,CreateFile,ProcessHacker.exe,6620,C:\Windows\System32\TextInputFramework.dll,8de1f41261511e7ee98ddba047eaad32,,
+14:22:13,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:13,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:13,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:13,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:13,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:13,File,CreateFile,svchost.exe,1504,C:\Windows\Fonts\segmdl2.ttf,4a7e315b05a1dbb021f519fe3a3b9bea,,
+14:22:13,File,CreateFile,svchost.exe,1504,C:\Windows\Fonts\segmdl2.ttf,4a7e315b05a1dbb021f519fe3a3b9bea,,
+14:22:16,Registry,RegDeleteValue,System,4,HKLM\System\CurrentControlSet\Control\hivelist\\REGISTRY\A\{5856D724-AFD5-4724-A08A-0D4CEF0C1578}
+14:22:16,Registry,RegDeleteValue,System,4,HKLM\System\CurrentControlSet\Control\hivelist\\REGISTRY\A\{72087cba-60d8-a2bf-d058-5cd3ebe4d2c6}
+14:22:16,Registry,RegSetValue,backgroundTaskHost.exe,5884,HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1000\Microsoft.Windows.Cortana_cw5n1h2txyewy,  =  13 93 EE 62 E4 28 D9 01 00 00 00 00 00 00 00 00
+14:22:16,Registry,RegSetValue,svchost.exe,744,HKCU\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager\CommitHistory\Microsoft.MicrosoftOfficeHub_8wekyb3d8bbwe!Microsoft.MicrosoftOfficeHub\Pure,  =  
+14:22:16,Registry,RegSetValue,svchost.exe,744,HKCU\Software\Microsoft\Windows NT\CurrentVersion\HostActivityManager\CommitHistory\Microsoft.Windows.Cortana_cw5n1h2txyewy!CortanaUI\Pure,  =  
+14:22:16,Registry,RegDeleteValue,svchost.exe,744,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\VolatileNotifications\41C64E6DA3840855
+14:22:16,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  4A 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:22:16,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  A9 02 00 00 00 00 00 00 04 00 04 00 01 02 01 00
+14:22:18,Registry,RegSetValue,DllHost.exe,1564,HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1000\\Device\HarddiskVolume1\Windows\System32\dllhost.exe,  =  B4 35 08 64 E4 28 D9 01 00 00 00 00 00 00 00 00
+14:22:19,Process,CreateProcess,svchost.exe,2316,wmiadap.exe /F /T /R,3768
+14:22:20,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\CatRoot
+14:22:20,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\catroot2
+14:22:20,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\CatRoot
+14:22:20,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\catroot2
+14:22:20,File,CreateFile,WMIADAP.EXE,3768,C:\Windows\System32\wbem\Performance\WmiApRpl_new.h,N/A
+14:22:22,Network,UDP Receive,svchost.exe,1696
+14:22:22,Network,UDP Receive,svchost.exe,1696
+14:22:22,Registry,RegSetValue,svchost.exe,744,HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1000\\Device\HarddiskVolume1\Windows\System32\dllhost.exe,  =  05 27 F4 66 E4 28 D9 01 00 00 00 00 00 00 00 00
+14:22:22,Process,CreateProcess,svchost.exe,744,C:\Windows\system32\DllHost.exe /Processid:{4FE95D37-3459-4ECC-AC3E-F7ABBE4E8AED},7084
+14:22:23,Registry,RegSetValue,Explorer.EXE,1288,HKCU\Software\Microsoft\Windows\CurrentVersion\Security and Maintenance\Checks\{E8433B72-5842-4d43-8645-BC2C35960837}.check.101\CheckSetting,  =  23 00 41 00 43 00 42 00 6C 00 6F 00 62 00 00 00
+14:22:23,Registry,RegSetValue,Explorer.EXE,1288,HKCU\Software\Microsoft\Windows\CurrentVersion\Security and Maintenance\Checks\{E8433B72-5842-4d43-8645-BC2C35960837}.check.102\CheckSetting,  =  23 00 41 00 43 00 42 00 6C 00 6F 00 62 00 00 00
+14:22:23,Registry,RegSetValue,ShellExperienceHost.exe,4540,\REGISTRY\A\{a9afcca2-8f97-fa3d-daab-66bfd250ce59}\LocalState\PeekBadges,
+14:22:23,Registry,RegSetValue,svchost.exe,1632,HKLM\SOFTWARE\Microsoft\Multimedia\Audio\Journal\Render,  =  53 00 57 00 44 00 5C 00 4D 00 4D 00 44 00 45 00
+14:22:23,File,CreateFile,svchost.exe,1504,C:\Windows\Fonts\seguisb.ttf,0ee817aaec4df31da6affa8f88c1d3be,,
+14:22:23,File,CreateFile,svchost.exe,1504,C:\Windows\Fonts\seguisb.ttf,0ee817aaec4df31da6affa8f88c1d3be,,
+14:22:24,Network,UDP Receive,svchost.exe,6336
+14:22:24,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:24,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:24,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:24,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:24,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:24,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:24,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:25,Network,UDP Send,svchost.exe,1696,192.168.51.1:53
+14:22:25,Network,UDP Receive,svchost.exe,1696
+14:22:26,Registry,RegSetValue,svchost.exe,1632,HKLM\SOFTWARE\Microsoft\Multimedia\Audio\Journal\Render,  =  53 00 57 00 44 00 5C 00 4D 00 4D 00 44 00 45 00
+14:22:26,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:26,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:27,Process,CreateProcess,Explorer.EXE,1288,C:\Users\IEUser\Desktop\a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe ,6952
+14:22:27,Registry,RegSetValue,svchost.exe,2212,HKCU\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\Store\C:\Users\IEUser\Desktop\a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,  =  53 41 43 50 01 00 00 00 00 00 00 00 07 00 00 00
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Users\IEUser\Desktop\a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,fb3be4185b968faec0c3ab87fb4b35aa,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\ntdll.dll,bb4fde7f71302624e9707ec59f0a3763,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\kernel32.dll,53d9f3bb592d584bc119c6af16e7575b,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\KernelBase.dll,cdffa0434cb8e4a74212690250b80bc4,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\rpcrt4.dll,0d57c7c8c3e2618d64d9a7e266e95b09,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\ws2_32.dll,7443bb4055522a25cc73b7ac18f826fc,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\IPHLPAPI.DLL,190053992a600e1e07d82b3afd59a855,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\ucrtbase.dll,7ad5816a8d24333f90aa8f71b7ac8b1c,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\profapi.dll,68e256f56c74b31867e23b8143b509c3,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\userenv.dll,ff62e35039ccddb9f5e1283ae1741363,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\msasn1.dll,6c2ee08e0066a9dcbc77612cacf76eed,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\crypt32.dll,c478e26761eef315c298f4986e58c818,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\win32u.dll,65d63d5f9a9d6988c9e3db4862d8c1e0,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\msvcp_win.dll,967b050da2325cd7bc8f7b5a3eed70ed,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\gdi32full.dll,85fdb9dfd439ecfa8b35fac1627e4f0a,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\gdi32.dll,00b22901a8c6d1c67dd7b0e2d63763ab,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\user32.dll,f9068469c512ab3b8ee0306a1b40cb56,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\msvcrt.dll,9b2b0e1d4965c3c6c9e699a9f6738ffb,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\cfgmgr32.dll,02411b2016d3a537759143033c2d3aa6,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\bcryptprimitives.dll,96da7f379b07dc2496d48d55cf3c0dd8,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\combase.dll,6c28951826cb3339a320224696688f27,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\SHCore.dll,cabc32218756d2fe73da9d343d676729,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\sechost.dll,cedd2c232aa5f18c7917497361e76f61,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\advapi32.dll,14fbf8ba6df05fcdb75f5e981c2b031a,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\powrprof.dll,082136dc077fad6c3d1ed64bf46888a6,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\shlwapi.dll,eca7d40680c32fd41fb7a1b30aa5e114,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\kernel.appcore.dll,56753185d301d7718470a4adf780395b,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\windows.storage.dll,75931f260631eb6961efc911d5959765,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\cryptsp.dll,f90316fe094f4ab2fef98ca624a04654,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\shell32.dll,01ce3fdc3aaf5e7e6b43378899ab3953,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\ole32.dll,d77affffadce023aa3b8e9aad2759a99,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\bcrypt.dll,60af5455c0a180e95dad7e851d7407db,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\cryptbase.dll,40349c0cc1a2d08e9e5fff65296e29df,,
+14:22:27,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\imm32.dll,a5cf51e5938bc3b36f035678eadffad3,,
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyInternetBytes,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyLanBytes,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyInternetBytes,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyLanBytes,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyCdnBytes,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateFrBps,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateBkBps,  =  
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\MonthID,  =  1
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:22:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:22:28,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\CatRoot
+14:22:28,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\catroot2
+14:22:28,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\CatRoot
+14:22:28,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\catroot2
+14:22:28,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,6b23cd1017a5e58abd2615ec6545b2de,,
+14:22:28,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,6b23cd1017a5e58abd2615ec6545b2de,,
+14:22:28,File,CreateFolder,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Users\IEUser\AppData\Local\Microsoft\Windows\Caches
+14:22:28,File,CreateFolder,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Users\IEUser\AppData\Local\Microsoft\Windows\Caches
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\ProxyBypass,  =  1
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\IntranetName,  =  1
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\UNCAsIntranet,  =  1
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\AutoDetect,  =  0
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\ProxyBypass,  =  1
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\IntranetName,  =  1
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\UNCAsIntranet,  =  1
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings\ZoneMap\AutoDetect,  =  0
+14:22:28,Process,CreateProcess,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\schtasks.exe /CREATE /TN Windows\IntelComputingToolkit\IntelUpdaterTask /TR C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe /SC MINUTE,4088
+14:22:28,File,CreateFolder,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\ProgramData\lnteIIxculler
+14:22:28,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,6b23cd1017a5e58abd2615ec6545b2de,,
+14:22:28,Process,CreateProcess,schtasks.exe,4088,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,2908
+14:22:28,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:28,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:28,Process,CreateProcess,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\icacls.exe C:\ProgramData\lnteIIxculler /inheritance:e /deny *S-1-1-0:(R,REA,RA,RD),4808
+14:22:28,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:28,Process,CreateProcess,icacls.exe,4808,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,3488
+14:22:28,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:28,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:28,Process,CreateProcess,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\icacls.exe C:\ProgramData\lnteIIxculler /inheritance:e /deny *S-1-5-7:(R,REA,RA,RD),1372
+14:22:28,Process,CreateProcess,icacls.exe,1372,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,3292
+14:22:28,Process,CreateProcess,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\Windows\System32\icacls.exe C:\ProgramData\lnteIIxculler /inheritance:e /deny admin:(R,REA,RA,RD),3004
+14:22:28,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced\ShowSuperHidden,  =  0
+14:22:28,File,CreateFile,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,6b23cd1017a5e58abd2615ec6545b2de,,
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Windows\SD,  =  01 00 04 8C E8 00 00 00 04 01 00 00 00 00 00 00
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Windows\IntelComputingToolkit\SD,  =  01 00 04 8C E8 00 00 00 04 01 00 00 00 00 00 00
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Windows\IntelComputingToolkit\IntelUpdaterTask\SD,  =  01 00 04 80 94 00 00 00 B0 00 00 00 00 00 00 00
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Windows\IntelComputingToolkit\IntelUpdaterTask\Id,  =  {299DAB08-9E7E-4961-989F-47838E6C051E}
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tree\Windows\IntelComputingToolkit\IntelUpdaterTask\Index,  =  3
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Path,  =  \Windows\IntelComputingToolkit\IntelUpdaterTask
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Hash,  =  31 A3 28 2A ED 3F A9 CA F5 5A 4E A3 72 4B 95 CA
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Schema,  =  65538
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Version
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Date,  =  2023-01-15T14:22:29
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\SecurityDescriptor
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Source
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Author,  =  MSEDGEWIN10\IEUser
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Description
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Documentation
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\URI,  =  \Windows\IntelComputingToolkit\IntelUpdaterTask
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Data
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Package
+14:22:29,Registry,RegDeleteValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Capabilities
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Triggers,  =  17 00 00 00 00 00 00 00 01 07 01 00 00 00 0F 00
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\Actions,  =  03 00 0C 00 00 00 41 00 75 00 74 00 68 00 6F 00
+14:22:29,File,CreateFile,svchost.exe,1120,C:\Windows\System32\Tasks\Windows\IntelComputingToolkit\IntelUpdaterTask,3b858db6f81e023092f8c31bb24f4bec,,
+14:22:29,Process,CreateProcess,icacls.exe,3004,\??\C:\Windows\system32\conhost.exe 0xffffffff -ForceV1,2760
+14:22:29,File,CreateFile,svchost.exe,1120,C:\Windows\System32\Tasks\Windows\IntelComputingToolkit\IntelUpdaterTask,3b858db6f81e023092f8c31bb24f4bec,,
+14:22:29,File,CreateFolder,svchost.exe,1120,C:\Windows\System32\Tasks\Windows\IntelComputingToolkit
+14:22:29,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:22:29,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:22:29,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\DynamicInfo,  =  03 00 00 00 01 57 A4 6A E4 28 D9 01 00 00 00 00
+14:22:29,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\CatRoot
+14:22:29,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\catroot2
+14:22:29,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\CatRoot
+14:22:29,File,CreateFolder,ProcessHacker.exe,6620,C:\Windows\System32\catroot2
+14:22:29,File,CreateFolder,icacls.exe,4808,C:\ProgramData
+14:22:29,File,CreateFolder,icacls.exe,1372,C:\ProgramData
+14:22:35,Registry,RegSetValue,DllHost.exe,7084,HKLM\System\CurrentControlSet\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1000\\Device\HarddiskVolume1\Windows\System32\dllhost.exe,  =  B4 91 AD 6E E4 28 D9 01 00 00 00 00 00 00 00 00
+14:22:38,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:38,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:39,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:39,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:42,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  AA 02 00 00 00 00 00 00 04 00 04 00 01 02 01 00
+14:22:42,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  4B 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:22:42,Registry,RegSetValue,a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,6952,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  4C 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:22:44,Registry,RegSetValue,ShellExperienceHost.exe,4540,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  4D 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:22:44,Registry,RegSetValue,ShellExperienceHost.exe,4540,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  4E 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:22:44,Registry,RegSetValue,svchost.exe,2212,HKCU\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\Store\C:\Users\IEUser\Desktop\a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe,  =  53 41 43 50 01 00 00 00 00 00 00 00 07 00 00 00
+14:22:44,File,CreateFile,svchost.exe,2212,C:\Windows\appcompat\Programs\Amcache.hve,d007ec51f2887d85d60eeebef41fb360,,
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\WritePermissionsCheck,  =  1
+14:22:45,Registry,RegDeleteKey,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\PermissionsCheckTestKey
+14:22:45,File,CreateFile,svchost.exe,2212,C:\Windows\appcompat\Programs\Amcache.hve,d007ec51f2887d85d60eeebef41fb360,,
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\WritePermissionsCheck,  =  1
+14:22:45,Registry,RegDeleteKey,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\PermissionsCheckTestKey
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\ProgramId,  =  00067a24675a89fcc093dca5c9dded4d66ab0000ffff
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\FileId,  =  00001178b06bceea6a8ef6d0a7e16d0b0e8fc600f9ce
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\LowerCaseLongPath,  =  c:\users\ieuser\desktop\a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\LongPathHash,  =  a0434fdcaec62f8a|a267e31d94d70b1
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\Name,  =  a0434fdcaec62f8af073f34c580a94cb58d21203f5edf2ccbbcc467b53570d87.exe
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\Publisher,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\Version,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\BinFileVersion,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\BinaryType,  =  pe64_amd64
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\ProductName,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\ProductVersion,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\LinkDate,  =  01/05/2023 19:31:14
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\BinProductVersion,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\Size,  =  
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\Language,  =  0
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\IsPeFile,  =  1
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\IsOsComponent,  =  0
+14:22:45,Registry,RegSetValue,svchost.exe,2212,\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}\Root\InventoryApplicationFile\a0434fdcaec62f8a|a267e31d94d70b1\Usn,  =  
+14:22:45,Registry,RegDeleteValue,System,4,HKLM\System\CurrentControlSet\Control\hivelist\\REGISTRY\A\{0613e272-6ccf-2198-003e-94b0244d7b14}
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyInternetBytes,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyLanBytes,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyInternetBytes,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyLanBytes,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyCdnBytes,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateFrBps,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateBkBps,  =  
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\MonthID,  =  1
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:22:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:22:49,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:49,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:51,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:51,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:54,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:22:54,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:54,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:54,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:54,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:58,Registry,RegSetValue,SearchProtocolHost.exe,4216,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  4F 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:22:58,Registry,RegSetValue,SearchProtocolHost.exe,4216,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  AB 02 00 00 00 00 00 00 04 00 04 00 01 02 01 00
+14:22:58,Registry,RegSetValue,SearchProtocolHost.exe,4216,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  AC 02 00 00 00 00 00 00 04 00 04 00 01 02 01 00
+14:22:59,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:59,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:22:59,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:22:59,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:00,Registry,RegSetValue,svchost.exe,2300,HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider\StartTime,  =  
+14:23:01,Process,CreateProcess,svchost.exe,1120,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,3512
+14:23:01,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\DynamicInfo,  =  03 00 00 00 01 57 A4 6A E4 28 D9 01 4A A1 33 7E
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,6b23cd1017a5e58abd2615ec6545b2de,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\ntdll.dll,bb4fde7f71302624e9707ec59f0a3763,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\kernel32.dll,53d9f3bb592d584bc119c6af16e7575b,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\KernelBase.dll,cdffa0434cb8e4a74212690250b80bc4,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\rpcrt4.dll,0d57c7c8c3e2618d64d9a7e266e95b09,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\ws2_32.dll,7443bb4055522a25cc73b7ac18f826fc,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\IPHLPAPI.DLL,190053992a600e1e07d82b3afd59a855,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\ucrtbase.dll,7ad5816a8d24333f90aa8f71b7ac8b1c,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\profapi.dll,68e256f56c74b31867e23b8143b509c3,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\userenv.dll,ff62e35039ccddb9f5e1283ae1741363,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\msasn1.dll,6c2ee08e0066a9dcbc77612cacf76eed,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\crypt32.dll,c478e26761eef315c298f4986e58c818,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\win32u.dll,65d63d5f9a9d6988c9e3db4862d8c1e0,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\msvcp_win.dll,967b050da2325cd7bc8f7b5a3eed70ed,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\gdi32full.dll,85fdb9dfd439ecfa8b35fac1627e4f0a,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\gdi32.dll,00b22901a8c6d1c67dd7b0e2d63763ab,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\user32.dll,f9068469c512ab3b8ee0306a1b40cb56,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\msvcrt.dll,9b2b0e1d4965c3c6c9e699a9f6738ffb,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\cfgmgr32.dll,02411b2016d3a537759143033c2d3aa6,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\bcryptprimitives.dll,96da7f379b07dc2496d48d55cf3c0dd8,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\combase.dll,6c28951826cb3339a320224696688f27,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\SHCore.dll,cabc32218756d2fe73da9d343d676729,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\sechost.dll,cedd2c232aa5f18c7917497361e76f61,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\advapi32.dll,14fbf8ba6df05fcdb75f5e981c2b031a,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\powrprof.dll,082136dc077fad6c3d1ed64bf46888a6,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\shlwapi.dll,eca7d40680c32fd41fb7a1b30aa5e114,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\kernel.appcore.dll,56753185d301d7718470a4adf780395b,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\windows.storage.dll,75931f260631eb6961efc911d5959765,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\cryptsp.dll,f90316fe094f4ab2fef98ca624a04654,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\shell32.dll,01ce3fdc3aaf5e7e6b43378899ab3953,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\ole32.dll,d77affffadce023aa3b8e9aad2759a99,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\bcrypt.dll,60af5455c0a180e95dad7e851d7407db,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\cryptbase.dll,40349c0cc1a2d08e9e5fff65296e29df,,
+14:23:01,File,CreateFile,IntelCacheUpdater.exe,3512,C:\Windows\System32\imm32.dll,a5cf51e5938bc3b36f035678eadffad3,,
+14:23:02,Process,CreateProcess,IntelCacheUpdater.exe,3512,C:\Windows\Microsoft.NET\Framework64\v4.0.30319\AppLaunch.exe,3504
+14:23:03,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\DynamicInfo,  =  03 00 00 00 01 57 A4 6A E4 28 D9 01 4A A1 33 7E
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyInternetBytes,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyLanBytes,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyInternetBytes,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyLanBytes,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyCdnBytes,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateFrBps,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateBkBps,  =  
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\MonthID,  =  1
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:13,File,CreateFile,svchost.exe,2308,C:\Windows\System32\WinBioDatabase\51F39552-1075-4199-B513-0C10EA185DB0.DAT,8c0d136123dad24b77451fcfd5409e1a,,
+14:23:14,Registry,RegSetValue,services.exe,548,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  50 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:23:15,Registry,RegSetValue,svchost.exe,784,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  51 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:23:15,Registry,RegSetValue,svchost.exe,744,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  52 05 00 00 00 00 00 00 04 00 04 00 01 00 02 00
+14:23:15,Registry,RegSetValue,dwm.exe,908,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  53 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:15,Registry,RegSetValue,dwm.exe,908,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  54 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:15,Registry,RegSetValue,dwm.exe,908,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  55 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:15,Registry,RegSetValue,dwm.exe,908,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  56 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:16,Registry,RegSetValue,svchost.exe,320,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  57 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:16,Registry,RegSetValue,svchost.exe,1632,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  58 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:16,Registry,RegSetValue,svchost.exe,1632,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  59 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:16,Registry,RegSetValue,svchost.exe,1128,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  5A 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:17,Network,UDP Receive,svchost.exe,6336
+14:23:18,Process,CreateProcess,Upfc.exe,1164,C:\Windows\System32\sihclient.exe  /cv pZwNNgPxbk+zpodZTC3RPg.0.1,2188
+14:23:18,Registry,RegSetValue,Upfc.exe,1164,HKLM\SYSTEM\WaaS\Upfc\LastSihPeriodicLaunchAttempt,  =  2023-01-15T13:23:18Z
+14:23:18,Registry,RegSetValue,Upfc.exe,1164,HKLM\SYSTEM\WaaS\Upfc\InstanceInProgress,  =  0
+14:23:18,Network,TCP Send,sihclient.exe,2188,192.168.51.1:443
+14:23:18,Network,TCP Receive,sihclient.exe,2188
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,Registry,RegSetValue,sihclient.exe,2188,HKU\.DEFAULT\Software\Classes\Local Settings\MuiCache\17\52C64B7E\LanguageList,  =  en-US, en
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,Network,TCP Send,sihclient.exe,2188,192.168.51.1:80
+14:23:18,Network,TCP Receive,sihclient.exe,2188
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\57C8EDB95DF3F0AD4EE2DC2B8CFD4157,019f0b9ade1a8f7119fcbd576636ad4e,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\57C8EDB95DF3F0AD4EE2DC2B8CFD4157,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\MetaData\77EC63BDA74BD0D0E0426DC8F8008506,cab0f94f08083c05acbcdcc6e5b739d6,,
+14:23:18,File,CreateFolder,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content
+14:23:18,File,CreateFile,sihclient.exe,2188,C:\Windows\System32\config\systemprofile\AppData\LocalLow\Microsoft\CryptnetUrlCache\Content\77EC63BDA74BD0D0E0426DC8F8008506,be5eae9bd85769bce02d6e52a4927bcd,,
+14:23:19,Registry,RegSetValue,svchost.exe,2300,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  5B 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:20,Registry,RegSetValue,svchost.exe,2300,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  5C 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:20,Registry,RegSetValue,svchost.exe,2300,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  5D 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:25,File,DeleteFile,MsMpEng.exe,2688,C:\ProgramData\Microsoft\Windows Defender\Scans\History\Store\0192762EEEA99E4819525A61FBA93135
+14:23:25,File,DeleteFile,MsMpEng.exe,2688,C:\ProgramData\Microsoft\Windows Defender\Scans\History\Store\533BFA516029942A27E922E8F455EB50
+14:23:25,File,CreateFile,MsMpEng.exe,2688,C:\ProgramData\Microsoft\Windows Defender\Scans\mpenginedb.db,aef390f35385e934db9cb1e34a547209,,
+14:23:25,File,CreateFile,MsMpEng.exe,2688,C:\ProgramData\Microsoft\Windows Defender\Scans\mpenginedb.db,aef390f35385e934db9cb1e34a547209,,
+14:23:25,File,CreateFile,MsMpEng.exe,2688,C:\ProgramData\Microsoft\Windows Defender\Scans\mpenginedb.db-wal,b68d39a0e8ba2d9f65c7d808c36759ec,,
+14:23:25,Registry,RegSetValue,MsMpEng.exe,2688,HKLM\SOFTWARE\Microsoft\Windows Defender\Diagnostics\LastKnownGoodEngineCandidate,  =  03 00 F4 4C 01 00 01 00
+14:23:25,Network,UDP Receive,svchost.exe,6336
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyInternetBytes,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyLanBytes,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyInternetBytes,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyLanBytes,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyCdnBytes,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateFrBps,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateBkBps,  =  
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\MonthID,  =  1
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:28,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:29,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:29,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:29,Registry,RegSetValue,svchost.exe,1204,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  5E 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:29,Registry,RegSetValue,svchost.exe,1204,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  5F 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:29,Registry,RegSetValue,sihost.exe,3892,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  60 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,svchost.exe,3920,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  61 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,sihost.exe,3892,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  62 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,svchost.exe,3976,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  63 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,sihost.exe,3892,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  64 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,sihost.exe,3892,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  65 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,taskhostw.exe,4052,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  66 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,sihost.exe,3892,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  67 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,svchost.exe,3216,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  68 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,ctfmon.exe,3184,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  69 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,svchost.exe,3640,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  6A 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,svchost.exe,3976,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  6B 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Process,CreateProcess,svchost.exe,1120,taskhostw.exe Logon,4832
+14:23:30,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{5A11391A-411A-4517-97AA-0053275B1332}\DynamicInfo,  =  03 00 00 00 24 80 F2 17 96 DE D4 01 78 B7 47 8F
+14:23:30,Registry,RegSetValue,svchost.exe,3976,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  6C 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,svchost.exe,3976,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  AD 02 00 00 00 00 00 00 04 00 04 00 01 02 02 00
+14:23:30,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{5A11391A-411A-4517-97AA-0053275B1332}\DynamicInfo,  =  03 00 00 00 24 80 F2 17 96 DE D4 01 78 B7 47 8F
+14:23:30,Registry,RegSetValue,svchost.exe,3640,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  6D 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  6E 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:30,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  AE 02 00 00 00 00 00 00 04 00 04 00 01 02 03 00
+14:23:30,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  6F 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  70 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  AF 02 00 00 00 00 00 00 04 00 04 00 01 02 03 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  71 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B0 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  72 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  73 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:31,Registry,RegSetValue,services.exe,548,HKLM\System\CurrentControlSet\Services\BITS\Start,  =  3
+14:23:31,File,CreateFile,svchost.exe,6264,C:\ProgramData\Microsoft\Network\Downloader\edb.chk,5a53b3d023df13446c153570c1128ade,,
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B1 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:31,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  74 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:31,File,CreateFile,svchost.exe,6264,C:\ProgramData\Microsoft\Network\Downloader\edb.chk,5a53b3d023df13446c153570c1128ade,,
+14:23:31,File,CreateFile,svchost.exe,6264,C:\ProgramData\Microsoft\Network\Downloader\edb.chk,5a53b3d023df13446c153570c1128ade,,
+14:23:31,Registry,RegDeleteValue,svchost.exe,6264,HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\BITS\PerfMMFileName
+14:23:45,Registry,RegSetValue,ctfmon.exe,3184,HKCU\Software\Microsoft\Input\Settings\Insights,  =  01 00 00 00 07 1D E8 C1 31 CC 83 60 A3 D6 D9 C1
+14:23:45,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:23:45,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:23:45,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:23:45,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:23:45,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:23:45,File,CreateFolder,Explorer.EXE,1288,C:\Users\IEUser\Desktop
+14:23:46,Registry,RegSetValue,svchost.exe,4172,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  75 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:46,Registry,RegSetValue,svchost.exe,4172,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B2 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:47,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC1C75,  =  76 05 00 00 00 00 00 00 04 00 04 00 01 00 03 00
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyInternetBytes,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyLanBytes,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyInternetBytes,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyLanBytes,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyCdnBytes,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateFrBps,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateBkBps,  =  
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\MonthID,  =  1
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:48,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:48,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B3 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:48,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B4 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:49,Registry,RegSetValue,Explorer.EXE,1288,HKCU\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager\Subscriptions\346481\LastAccessed,  =  
+14:23:49,Registry,RegSetValue,Explorer.EXE,1288,HKCU\Software\Microsoft\Windows\CurrentVersion\CloudStore\Store\Cache\DefaultAccount\$$windows.data.signals.registrations\Current\Data,  =  02 00 00 00 53 9A D7 9A E4 28 D9 01 00 00 00 00
+14:23:49,Registry,RegDeleteKey,Explorer.EXE,1288,HKCU\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager\Subscriptions\346481\Aliases
+14:23:52,Registry,RegSetValue,Explorer.EXE,1288,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B5 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:55,Registry,RegSetValue,RuntimeBroker.exe,5628,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B6 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:57,Registry,RegSetValue,RuntimeBroker.exe,4772,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B7 02 00 00 00 00 00 00 04 00 04 00 01 02 04 00
+14:23:59,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:23:59,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:23:59,File,DeleteFile,WMIADAP.EXE,3768,C:\Windows\System32\wbem\Performance\WmiApRpl.h
+14:23:59,File,CreateFolder,WMIADAP.EXE,3768,C:\Windows\System32\wbem\Performance
+14:23:59,File,RenameFile,WMIADAP.EXE,3768,C:\Windows\System32\wbem\Performance\WmiApRpl_new.h,C:\Windows\System32\wbem\Performance\WmiApRpl.h
+14:23:59,File,CreateFile,WMIADAP.EXE,3768,C:\Windows\System32\wbem\Performance\WmiApRpl_new.ini,2667367f9339639af825e7122ce3b2a3,,
+14:24:00,Registry,RegSetValue,svchost.exe,2300,HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\VFUProvider\StartTime,  =  
+14:24:00,Process,CreateProcess,svchost.exe,1120,C:\ProgramData\lnteIIxculler\IntelCacheUpdater.exe,5160
+14:24:00,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\DynamicInfo,  =  03 00 00 00 01 57 A4 6A E4 28 D9 01 1B A5 F1 A0
+14:24:01,Process,CreateProcess,IntelCacheUpdater.exe,5160,C:\Windows\Microsoft.NET\Framework64\v4.0.30319\AppLaunch.exe,1384
+14:24:01,Registry,RegSetValue,svchost.exe,1252,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B8 02 00 00 00 00 00 00 04 00 04 00 01 02 05 00
+14:24:02,Registry,RegSetValue,svchost.exe,1120,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Schedule\TaskCache\Tasks\{299DAB08-9E7E-4961-989F-47838E6C051E}\DynamicInfo,  =  03 00 00 00 01 57 A4 6A E4 28 D9 01 1B A5 F1 A0
+14:24:04,File,CreateFile,DllHost.exe,3408,C:\Users\IEUser\AppData\Local\Packages\Microsoft.Windows.Cortana_cw5n1h2txyewy\AppData\Indexed DB\edb.chk,eca1e83f1e6b9b504c4e9eec35523cf8,,
+14:24:04,File,CreateFile,DllHost.exe,3408,C:\Users\IEUser\AppData\Local\Packages\Microsoft.Windows.Cortana_cw5n1h2txyewy\AppData\Indexed DB\edb.chk,eca1e83f1e6b9b504c4e9eec35523cf8,,
+14:24:04,File,CreateFile,DllHost.exe,3408,C:\Users\IEUser\AppData\Local\Packages\Microsoft.Windows.Cortana_cw5n1h2txyewy\AppData\Indexed DB\edb.chk,eca1e83f1e6b9b504c4e9eec35523cf8,,
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyInternetBytes,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\UploadMonthlyLanBytes,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyInternetBytes,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyLanBytes,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyCdnBytes,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateFrBps,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\DownloadMonthlyRateBkBps,  =  
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Usage\MonthID,  =  1
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DownloadMode_BackCompat,  =  1
+14:24:08,Registry,RegSetValue,svchost.exe,3580,HKU\S-1-5-20\Software\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config\DODownloadMode,  =  1
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\S-1-5-18_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleCount,  =  0
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\S-1-5-18_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleStartedTime,  =  
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\S-1-5-19_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleCount,  =  0
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\S-1-5-19_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleStartedTime,  =  
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\WLIDSVC_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleCount,  =  0
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\WLIDSVC_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleStartedTime,  =  
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\S-1-5-21-321011808-3761883066-353627080-1000_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleCount,  =  0
+14:24:18,Registry,RegSetValue,svchost.exe,4972,HKLM\SOFTWARE\Microsoft\IdentityCRL\ThrottleCache\S-1-5-21-321011808-3761883066-353627080-1000_{DF60E2DF-88AD-4526-AE21-83D130EF0F68}\ThrottleStartedTime,  =  
+14:24:19,Registry,RegSetValue,RuntimeBroker.exe,3784,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  B9 02 00 00 00 00 00 00 04 00 04 00 01 02 05 00
+14:24:23,Registry,RegSetValue,OneDrive.exe,5968,HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Notifications\Data\418A073AA3BC3475,  =  BA 02 00 00 00 00 00 00 04 00 04 00 01 02 05 00
